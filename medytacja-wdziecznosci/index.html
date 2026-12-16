@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Medytacja wdzięczności — spokojny oddech i otwarta uwaga</title>
+<meta name="description" content="Medytacja wdzięczności: 5 lub 10 minut prowadzonego, spokojnego oddechu, otwartej uwagi i wdzięczności. Działa w przeglądarce, nic nie opuszcza urządzenia.">
+<!-- Prototype: keep out of search until launch -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#1F1B17">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="prog.css?v=3">
+</head>
+<body>
+
+<!-- Texts come from content.js (data-i18n = text, data-i18n-html = text with markup). -->
+<canvas id="field" aria-hidden="true"></canvas>
+
+<main id="app">
+
+  <!-- 1. Safety -->
+  <section class="screen" id="screen-safety" aria-labelledby="safety-title" hidden>
+    <div class="card">
+      <div class="card-top">
+        <p class="eyebrow" data-i18n="safetyEyebrow"></p>
+        <button class="lang-btn" type="button" data-i18n="langSwitch"></button>
+      </div>
+      <h1 id="safety-title" data-i18n="safetyTitle"></h1>
+      <ul class="plain-list">
+        <li data-i18n="safety1"></li>
+        <li data-i18n="safety2"></li>
+        <li data-i18n="safety3"></li>
+        <li data-i18n="safety4"></li>
+      </ul>
+      <div class="crisis">
+        <h2 data-i18n="crisisTitle"></h2>
+        <label class="inline-label" for="region-select" data-i18n="region"></label>
+        <select id="region-select">
+          <option value="PL">Polska</option>
+          <option value="US">United States</option>
+          <option value="CA">Canada</option>
+          <option value="GB">United Kingdom</option>
+          <option value="IE">Ireland</option>
+          <option value="AU">Australia</option>
+          <option value="DEFAULT" data-i18n="regionOther"></option>
+        </select>
+        <ul class="crisis-list" id="crisis-list"></ul>
+        <a class="text-link" id="crisis-directory" target="_blank" rel="noopener" data-i18n="crisisDirectory"></a>
+      </div>
+      <button class="btn btn-primary" id="safety-ok" data-i18n="understand"></button>
+    </div>
+  </section>
+
+  <!-- 2. Home -->
+  <section class="screen" id="screen-home" aria-labelledby="home-title" hidden>
+    <div class="card">
+      <div class="card-top">
+        <p class="eyebrow" data-i18n="homeEyebrow"></p>
+        <button class="lang-btn" type="button" data-i18n="langSwitch"></button>
+      </div>
+      <h1 id="home-title" class="app-name"></h1>
+      <p class="lead" data-i18n="homeLead"></p>
+
+      <fieldset class="segmented">
+        <legend class="sr-only" data-i18n="lengthLabel"></legend>
+        <input type="radio" name="length" id="len-5" value="5" checked><label for="len-5" data-i18n="len5"></label>
+        <input type="radio" name="length" id="len-10" value="10"><label for="len-10" data-i18n="len10"></label>
+      </fieldset>
+
+      <div class="toggles">
+        <label class="switch" id="voice-wrap"><input type="checkbox" id="opt-voice"><span><span data-i18n="optVoice"></span> <span class="muted small" id="voice-soon" data-i18n="voiceSoon" hidden></span></span></label>
+        <label class="switch"><input type="checkbox" id="opt-captions" checked><span data-i18n="optCaptions"></span></label>
+        <label class="switch"><input type="checkbox" id="opt-sound" checked><span data-i18n="optSound"></span></label>
+        <label class="switch"><input type="checkbox" id="opt-eyes"><span data-i18n="optEyes"></span></label>
+      </div>
+      <p class="hint" id="eyes-hint" data-i18n="eyesHint" hidden></p>
+
+      <p class="pace-line"><span id="pace-line"></span> <span class="muted" id="pace-source"></span></p>
+
+      <div class="actions">
+        <button class="btn btn-primary" id="btn-begin" data-i18n="begin"></button>
+        <button class="btn btn-ghost" id="btn-calibrate" data-i18n="calibrate"></button>
+        <button class="btn btn-ghost" id="btn-practice" data-i18n="practice"></button>
+      </div>
+
+      <p class="footnote"><span data-i18n="footnote"></span>
+        <button class="link-btn" id="btn-safety" data-i18n="safetyLink"></button> ·
+        <a class="text-link" href="../index.html" data-i18n="siteLink"></a></p>
+    </div>
+  </section>
+
+  <!-- 3. Check-in / check-out -->
+  <section class="screen" id="screen-check" aria-labelledby="check-title" hidden>
+    <div class="card">
+      <p class="eyebrow" id="check-eyebrow"></p>
+      <h1 id="check-title"></h1>
+      <div class="slider-row">
+        <label for="sl-tension"><span data-i18n="tension"></span> <span class="slider-val" id="sl-tension-val">5</span></label>
+        <input type="range" id="sl-tension" min="0" max="10" step="1" value="5" aria-describedby="sl-tension-scale">
+        <div class="scale" id="sl-tension-scale"><span data-i18n="tensionLow"></span><span data-i18n="tensionHigh"></span></div>
+      </div>
+      <div class="slider-row">
+        <label for="sl-space"><span data-i18n="space"></span> <span class="slider-val" id="sl-space-val">5</span></label>
+        <input type="range" id="sl-space" min="0" max="10" step="1" value="5" aria-describedby="sl-space-scale">
+        <div class="scale" id="sl-space-scale"><span data-i18n="spaceLow"></span><span data-i18n="spaceHigh"></span></div>
+      </div>
+
+      <div id="checkout-extra" hidden>
+        <p class="q" id="pace-q" data-i18n="paceQ"></p>
+        <div class="segmented three" role="radiogroup" aria-labelledby="pace-q">
+          <input type="radio" name="pacefb" id="pfb-slow" value="slower"><label for="pfb-slow" data-i18n="pfbSlow"></label>
+          <input type="radio" name="pacefb" id="pfb-ok" value="ok" checked><label for="pfb-ok" data-i18n="pfbOk"></label>
+          <input type="radio" name="pacefb" id="pfb-fast" value="faster"><label for="pfb-fast" data-i18n="pfbFast"></label>
+        </div>
+        <label class="q" for="intention"><span data-i18n="intention"></span> <span class="muted" data-i18n="intentionNote"></span></label>
+        <input type="text" id="intention" maxlength="140" autocomplete="off">
+      </div>
+
+      <div class="actions">
+        <button class="btn btn-primary" id="check-continue" data-i18n="continue"></button>
+        <button class="btn btn-ghost" id="check-skip" data-i18n="skip"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Session (also used for calibration) -->
+  <section class="screen session" id="screen-session" hidden>
+    <div class="session-top">
+      <span id="phase-name"></span>
+      <span id="time-left">05:00</span>
+    </div>
+    <div class="breath-cue" id="breath-cue" aria-hidden="true"></div>
+    <p class="caption" id="caption" aria-live="polite"></p>
+    <div class="rating" id="rating" hidden>
+      <p id="rating-q"></p>
+      <div class="rating-btns" id="rating-btns" role="group"></div>
+      <p class="muted small" data-i18n="rateHint"></p>
+    </div>
+    <div class="session-controls" id="session-controls">
+      <button class="ctl" id="ctl-slower" data-i18n="slower"></button>
+      <button class="ctl" id="ctl-faster" data-i18n="faster"></button>
+      <button class="ctl" id="ctl-pause" data-i18n="pause"></button>
+      <button class="ctl ctl-end" id="ctl-end" data-i18n="end"></button>
+    </div>
+  </section>
+
+  <!-- 5. Grounding after ending early -->
+  <section class="screen" id="screen-grounding" aria-labelledby="ground-title" hidden>
+    <div class="card">
+      <p class="eyebrow" data-i18n="groundEyebrow"></p>
+      <h1 id="ground-title" data-i18n="groundTitle"></h1>
+      <ol class="plain-list numbered" id="ground-list"></ol>
+      <p class="muted" data-i18n="groundNote"></p>
+      <div class="actions">
+        <button class="btn btn-primary" id="ground-continue" data-i18n="continue"></button>
+        <button class="btn btn-ghost" id="ground-help" data-i18n="safetyLink"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. End -->
+  <section class="screen" id="screen-end" aria-labelledby="end-title" hidden>
+    <div class="card center">
+      <h1 id="end-title"></h1>
+      <p class="muted" id="end-sub"></p>
+      <div class="actions">
+        <button class="btn btn-primary" id="end-home" data-i18n="done"></button>
+        <button class="btn btn-ghost" id="end-practice" data-i18n="practice"></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Calibration intro / result -->
+  <section class="screen" id="screen-calib" aria-labelledby="calib-title" hidden>
+    <div class="card">
+      <p class="eyebrow" data-i18n="calibEyebrow"></p>
+      <h1 id="calib-title" data-i18n="calibTitle"></h1>
+      <div id="calib-intro">
+        <p data-i18n="calibIntro1"></p>
+        <p class="muted" data-i18n="calibIntro2"></p>
+        <div class="actions">
+          <button class="btn btn-primary" id="calib-start" data-i18n="start"></button>
+          <button class="btn btn-ghost" id="calib-back" data-i18n="back"></button>
+        </div>
+      </div>
+      <div id="calib-result" hidden>
+        <p id="calib-result-line"></p>
+        <table class="data-table">
+          <thead><tr><th scope="col" data-i18n="calibColPace"></th><th scope="col" data-i18n="calibColRating"></th></tr></thead>
+          <tbody id="calib-table"></tbody>
+        </table>
+        <div class="actions">
+          <button class="btn btn-primary" id="calib-done" data-i18n="done"></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Practice -->
+  <section class="screen" id="screen-practice" aria-labelledby="practice-title" hidden>
+    <div class="card wide">
+      <p class="eyebrow" data-i18n="practiceEyebrow"></p>
+      <h1 id="practice-title" data-i18n="practiceTitle"></h1>
+      <p class="muted" data-i18n="practiceNote"></p>
+      <div class="stats" id="stats"></div>
+      <h2 class="chart-title" data-i18n="chartTitle"></h2>
+      <div class="chart" id="chart"></div>
+      <div class="actions">
+        <button class="btn btn-primary" id="practice-home" data-i18n="back"></button>
+        <button class="btn btn-ghost danger" id="practice-clear" data-i18n="clear"></button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="content.js?v=3"></script>
+<script src="prog.js?v=3"></script>
+</body>
+</html>
