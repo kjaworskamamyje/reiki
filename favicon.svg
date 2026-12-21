@@ -1,4 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="6" fill="#5C7A62"/>
-  <text x="16" y="23" font-family="Georgia,serif" font-size="21" font-style="italic" fill="white" text-anchor="middle">K</text>
+<svg width="400" height="400" viewBox="0 0 680 680" role="img" xmlns="http://www.w3.org/2000/svg">
+<title>Reiki Healing – logo</title>
+<desc>Kwiat lotosu jako fraktal z koncentrycznych cienkich linii</desc>
+<g transform="translate(340,340)">
+<g id="fp">
+  <path fill="none" stroke="#6B5035" stroke-width="1.4" stroke-linecap="round" d="M0,0 C18,-45 22,-90 0,-130 C-22,-90 -18,-45 0,0"/>
+  <path fill="none" stroke="#8B6F4E" stroke-width="0.6" d="M0,-5 C15,-48 19,-88 0,-124 C-19,-88 -15,-48 0,-5"/>
+  <path fill="none" stroke="#9A7D5C" stroke-width="0.5" d="M0,-10 C13,-50 16,-86 0,-118 C-16,-86 -13,-50 0,-10"/>
+  <path fill="none" stroke="#A88D6A" stroke-width="0.5" d="M0,-15 C11,-52 14,-84 0,-112 C-14,-84 -11,-52 0,-15"/>
+  <path fill="none" stroke="#B69D78" stroke-width="0.4" d="M0,-20 C9,-54 11,-82 0,-106 C-11,-82 -9,-54 0,-20"/>
+  <path fill="none" stroke="#C4AD86" stroke-width="0.4" d="M0,-25 C7,-56 9,-80 0,-100 C-9,-80 -7,-56 0,-25"/>
+  <path fill="none" stroke="#D2BD94" stroke-width="0.4" d="M0,-30 C6,-57 7,-78 0,-94 C-7,-78 -6,-57 0,-30"/>
+  <path fill="none" stroke="#DFCCA2" stroke-width="0.3" d="M0,-35 C4,-58 5,-76 0,-88 C-5,-76 -4,-58 0,-35"/>
+  <path fill="none" stroke="#ECDBAF" stroke-width="0.3" d="M0,-40 C3,-59 3,-74 0,-82 C-3,-74 -3,-59 0,-40"/>
+</g>
+<use href="#fp" transform="rotate(0)"/>
+<use href="#fp" transform="rotate(45)"/>
+<use href="#fp" transform="rotate(90)"/>
+<use href="#fp" transform="rotate(135)"/>
+<use href="#fp" transform="rotate(180)"/>
+<use href="#fp" transform="rotate(225)"/>
+<use href="#fp" transform="rotate(270)"/>
+<use href="#fp" transform="rotate(315)"/>
+<g id="fp2">
+  <path fill="none" stroke="#6B5035" stroke-width="1.1" stroke-linecap="round" d="M0,0 C10,-28 13,-58 0,-82 C-13,-58 -10,-28 0,0"/>
+  <path fill="none" stroke="#9E8060" stroke-width="0.4" d="M0,-6 C8,-30 10,-56 0,-76 C-10,-56 -8,-30 0,-6"/>
+  <path fill="none" stroke="#B19070" stroke-width="0.4" d="M0,-12 C6,-32 8,-54 0,-70 C-8,-54 -6,-32 0,-12"/>
+  <path fill="none" stroke="#C4A080" stroke-width="0.3" d="M0,-18 C5,-34 6,-52 0,-64 C-6,-52 -5,-34 0,-18"/>
+  <path fill="none" stroke="#D6B090" stroke-width="0.3" d="M0,-24 C3,-36 4,-50 0,-58 C-4,-50 -3,-36 0,-24"/>
+  <path fill="none" stroke="#E8C8A0" stroke-width="0.3" d="M0,-30 C2,-38 2,-48 0,-52 C-2,-48 -2,-38 0,-30"/>
+</g>
+<use href="#fp2" transform="rotate(22.5)"/>
+<use href="#fp2" transform="rotate(67.5)"/>
+<use href="#fp2" transform="rotate(112.5)"/>
+<use href="#fp2" transform="rotate(157.5)"/>
+<use href="#fp2" transform="rotate(202.5)"/>
+<use href="#fp2" transform="rotate(247.5)"/>
+<use href="#fp2" transform="rotate(292.5)"/>
+<use href="#fp2" transform="rotate(337.5)"/>
+<g id="fp3">
+  <path fill="none" stroke="#6B5035" stroke-width="0.9" stroke-linecap="round" d="M0,0 C5,-14 6,-30 0,-42 C-6,-30 -5,-14 0,0"/>
+  <path fill="none" stroke="#B09070" stroke-width="0.3" d="M0,-6 C3,-16 4,-28 0,-36 C-4,-28 -3,-16 0,-6"/>
+  <path fill="none" stroke="#D4B090" stroke-width="0.3" d="M0,-12 C2,-18 2,-26 0,-30 C-2,-26 -2,-18 0,-12"/>
+</g>
+<use href="#fp3" transform="rotate(0)"/>
+<use href="#fp3" transform="rotate(22.5)"/>
+<use href="#fp3" transform="rotate(45)"/>
+<use href="#fp3" transform="rotate(67.5)"/>
+<use href="#fp3" transform="rotate(90)"/>
+<use href="#fp3" transform="rotate(112.5)"/>
+<use href="#fp3" transform="rotate(135)"/>
+<use href="#fp3" transform="rotate(157.5)"/>
+<use href="#fp3" transform="rotate(180)"/>
+<use href="#fp3" transform="rotate(202.5)"/>
+<use href="#fp3" transform="rotate(225)"/>
+<use href="#fp3" transform="rotate(247.5)"/>
+<use href="#fp3" transform="rotate(270)"/>
+<use href="#fp3" transform="rotate(292.5)"/>
+<use href="#fp3" transform="rotate(315)"/>
+<use href="#fp3" transform="rotate(337.5)"/>
+<circle r="12" fill="none" stroke="#6B5035" stroke-width="1.0"/>
+<circle r="9" fill="none" stroke="#8B6F4E" stroke-width="0.6"/>
+<circle r="6" fill="none" stroke="#A08060" stroke-width="0.5"/>
+<circle r="3.5" fill="none" stroke="#C0A070" stroke-width="0.4"/>
+<circle r="1.5" fill="#6B5035"/>
+<circle r="145" fill="none" stroke="#6B5035" stroke-width="1.2"/>
+<circle r="150" fill="none" stroke="#8B6F4E" stroke-width="0.5" opacity="0.6"/>
+<circle r="155" fill="none" stroke="#8B6F4E" stroke-width="0.3" opacity="0.3"/>
+</g>
 </svg>
