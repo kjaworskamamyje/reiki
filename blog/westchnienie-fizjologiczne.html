@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Westchnienie fizjologiczne – ćwiczenie, gdy głowa pędzi | Katarzyna Jaworska</title>
+<meta name="description" content="Dwa wdechy nosem i długi wydech. Darmowe ćwiczenie z kołem i dźwiękiem, 1 lub 5 minut, oraz to, co mówią o nim badania.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css">
+<link rel="canonical" href="https://www.reikihealing.pl/blog/westchnienie-fizjologiczne.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:url" content="https://www.reikihealing.pl/blog/westchnienie-fizjologiczne.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Westchnienie fizjologiczne – ćwiczenie, gdy głowa pędzi">
+<meta property="og:description" content="Dwa wdechy nosem i długi wydech. Darmowe ćwiczenie z kołem i dźwiękiem, 1 lub 5 minut, oraz to, co mówią o nim badania.">
+<meta property="og:image" content="https://www.reikihealing.pl/purple-spear-thistle-flower-blurred-field.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Westchnienie fizjologiczne – ćwiczenie, gdy głowa pędzi",
+  "description": "Dwa wdechy nosem i długi wydech. Darmowe ćwiczenie z kołem i dźwiękiem, 1 lub 5 minut, oraz to, co mówią o nim badania.",
+  "image": "https://www.reikihealing.pl/purple-spear-thistle-flower-blurred-field.jpg",
+  "author": { "@type": "Person", "name": "Katarzyna Jaworska", "url": "https://www.reikihealing.pl" },
+  "publisher": { "@type": "Organization", "name": "Katarzyna Jaworska Reiki", "url": "https://www.reikihealing.pl" },
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "mainEntityOfPage": "https://www.reikihealing.pl/blog/westchnienie-fizjologiczne.html",
+  "inLanguage": "pl-PL"
+}
+</script>
+<style>
+.stage{display:flex;align-items:center;justify-content:center;height:340px;position:relative}
+.ring{position:absolute;width:300px;height:300px;border:1px solid #c9a98a;border-radius:50%;opacity:.35}
+.orb{width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,#efe3d3 0%,#dcc5a8 70%,#c9a98a 100%);transform:scale(.35);transition:transform 1s ease-in-out}
+#cue{position:absolute;font-family:'Cormorant Garamond',serif;font-size:1.7rem;text-align:center}
+.controls{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.controls button{font:inherit;cursor:pointer;border-radius:50px;border:1px solid #c9a98a;background:none;color:var(--color-text);padding:9px 22px}
+.controls button[aria-pressed="true"]{background:#efe3d3}
+.controls #start{background:#8b6f4e;border-color:#8b6f4e;color:#fff}
+#left{text-align:center;min-height:1.7em;color:var(--color-text-light)}
+.safety{padding:16px 20px;border:1px solid var(--color-border);background:var(--color-bg-card);font-size:.9rem}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="container">
+    <a href="/" class="nav-logo">Katarzyna Jaworska | Reiki</a>
+    <div class="nav-right">
+      <a href="/" class="nav-link">Strona główna</a>
+      <a href="../blog.html" class="nav-link active">Blog</a>
+      <a href="/#booking" class="nav-cta">Umów wizytę</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="article-wrap">
+    <a href="../blog.html" class="back-link"><svg viewBox="0 0 12 12"><path d="M10 6H2M6 2L2 6l4 4"/></svg> Wróć do bloga</a>
+    <p class="article-cat">Wyciszenie umysłu</p>
+    <h1 class="article-title">Kiedy głowa pędzi: westchnienie fizjologiczne</h1>
+    <p class="article-meta">Dwa wdechy nosem, jeden długi wydech ustami. Nie musisz niczego wyciszać, wystarczy iść za kołem.</p>
+<div class="stage">
+  <div class="ring"></div>
+  <div class="orb" id="orb"></div>
+  <div id="cue" aria-live="polite">Gotowość</div>
+</div>
+
+<div class="controls">
+  <button type="button" data-min="1" aria-pressed="true">1 minuta</button>
+  <button type="button" data-min="5" aria-pressed="false">5 minut</button>
+  <button type="button" id="start">Zacznij</button>
+</div>
+<div class="controls" style="margin-top:12px">
+  <button type="button" data-sound="sea" aria-pressed="true">Morze</button>
+  <button type="button" data-sound="pad" aria-pressed="false">Miękki akord</button>
+  <button type="button" data-sound="bell" aria-pressed="false">Dzwonki</button>
+  <button type="button" data-sound="none" aria-pressed="false">Cisza</button>
+</div>
+<p id="left"></p>
+<div class="article-body">
+
+<h2>Czym jest westchnienie fizjologiczne?</h2>
+<p>To wzór oddechu, który ciało robi samo, na przykład po płaczu: wdech, krótki dodatkowy „dociągnięty” wdech i długi, spokojny wydech. Możesz go powtarzać świadomie. Może to być łatwiejsze niż samo obserwowanie oddechu, bo uwaga ma konkretne zadanie.</p>
+
+<h2>Jak to zrobić?</h2>
+<ul>
+  <li>Weź wdech nosem.</li>
+  <li>Zanim wypuścisz powietrze, dobierz jeszcze trochę, znów nosem.</li>
+  <li>Wypuść wszystko powoli ustami.</li>
+</ul>
+<p>Nie oddychaj na siłę. Jeśli tempo koła jest dla Ciebie za wolne albo za szybkie, idź swoim.</p>
+
+<h2>Co mówią badania?</h2>
+<p>W 28-dniowym badaniu (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9873947" target="_blank" rel="noopener"><u>Balban i in., Cell Reports Medicine, 2023</u></a>) porównano trzy ćwiczenia oddechowe z medytacją uważności, po 5 minut dziennie. Westchnienia dały największy wzrost pozytywnych emocji, istotnie większy niż medytacja. Chwilowy niepokój spadł we wszystkich grupach, także medytującej. Badanie było niewielkie i prowadzone zdalnie, więc nie dało się dokładnie kontrolować, jak uczestnicy ćwiczyli.</p>
+<p>Przegląd badań nad pracą z oddechem (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC9828383/" target="_blank" rel="noopener"><u>Fincham i in., 2023</u></a>) pokazał mały do umiarkowanego spadek odczuwanego stresu. Autorzy zalecają ostrożność: badania mają ograniczenia, a popularność takich ćwiczeń wyprzedza dowody.</p>
+<p class="safety">Ćwicz na siedząco lub leżąco, nigdy podczas prowadzenia auta ani w wodzie. Jeśli zakręci Ci się w głowie, wróć do zwykłego oddechu. To ćwiczenie nie zastępuje pomocy lekarza ani psychoterapeuty.</p>
+</div>
+    <div class="article-cta">
+      <h3>Chcesz wyciszyć się głębiej?</h3>
+      <p>Sesje Reiki w Warszawie i online.</p>
+      <a href="/#booking" class="btn-gold">Zarezerwuj sesję</a>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-name">Katarzyna Jaworska</div>
+    <div class="footer-copy">© 2025 Katarzyna Jaworska Reiki · Warszawa</div>
+    <div style="text-align:center;margin-top:12px;font-size:0.75rem;"><a href="../polityka-prywatnosci.html" style="color:var(--color-text-light,#6B6560);text-decoration:none;letter-spacing:0.06em;">Polityka prywatności</a> · <a href="../regulamin.html" style="color:var(--color-text-light,#6B6560);text-decoration:none;letter-spacing:0.06em;">Regulamin</a></div>
+    <div style="text-align:center;margin-top:16px;">
+      <a href="https://www.przelewy24.pl" target="_blank" rel="noopener" aria-label="Przelewy24" style="display:inline-block;opacity:0.7;">
+        <img src="../przelewy24-logo.svg" alt="Przelewy24" height="24" loading="lazy" onerror="this.outerHTML='<span style=&quot;font-size:0.7rem;color:#888;&quot;>Płatności: Przelewy24</span>'">
+      </a>
+    </div>
+  </div>
+</footer>
+<script>
+var PHASES = [
+  {text: 'Wdech nosem', sec: 1.3, scale: 0.75, ease: 'cubic-bezier(.2,.8,.3,1)'},
+  {text: 'Jeszcze trochę', sec: 0.7, scale: 1, ease: 'cubic-bezier(.1,.9,.2,1)'},
+  {text: 'Długi wydech ustami', sec: 6.5, scale: 0.35},
+  {text: 'Chwila spokoju', sec: 1.5, scale: 0.35}
+];
+var orb = document.getElementById('orb'), cue = document.getElementById('cue'),
+    start = document.getElementById('start'), left = document.getElementById('left'),
+    sound = 'sea';
+var minutes = 1, running = false, timer, endAt, audio, layers;
+
+document.querySelectorAll('[data-min]').forEach(function (b) {
+  b.onclick = function () {
+    minutes = Number(b.dataset.min);
+    document.querySelectorAll('[data-min]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+  };
+});
+
+document.querySelectorAll('[data-sound]').forEach(function (b) {
+  b.onclick = function () {
+    sound = b.dataset.sound;
+    document.querySelectorAll('[data-sound]').forEach(function (x) { x.setAttribute('aria-pressed', x === b); });
+    if (audio) { ['sea', 'pad'].forEach(function (k) { if (k !== sound) layers[k].gain.gain.setTargetAtTime(0, audio.currentTime, 0.2); }); }
+  };
+});
+
+function setupAudio() {
+  var buf = audio.createBuffer(1, audio.sampleRate * 4, audio.sampleRate), d = buf.getChannelData(0), last = 0;
+  for (var i = 0; i < d.length; i++) { last = (last + 0.02 * (Math.random() * 2 - 1)) / 1.02; d[i] = last * 3.5; }
+  var noise = audio.createBufferSource(), filter = audio.createBiquadFilter(), sea = audio.createGain();
+  noise.buffer = buf; noise.loop = true;
+  filter.type = 'lowpass'; filter.frequency.value = 300;
+  sea.gain.value = 0;
+  noise.connect(filter).connect(sea).connect(audio.destination);
+  noise.start();
+
+  var pad = audio.createGain();
+  pad.gain.value = 0;
+  pad.connect(audio.destination);
+  [[130.8, 0.5], [196, 0.3], [196.7, 0.2], [261.6, 0.12]].forEach(function (n) {
+    var o = audio.createOscillator(), g = audio.createGain();
+    o.frequency.value = n[0]; g.gain.value = n[1];
+    o.connect(g).connect(pad); o.start();
+  });
+  layers = { sea: { gain: sea, filter: filter }, pad: { gain: pad } };
+}
+
+function bell(freq) {
+  var t = audio.currentTime;
+  [[1, 0.09], [2.76, 0.02]].forEach(function (h) {
+    var o = audio.createOscillator(), g = audio.createGain();
+    o.frequency.value = freq * h[0];
+    g.gain.setValueAtTime(0, t);
+    g.gain.linearRampToValueAtTime(h[1], t + 0.05);
+    g.gain.exponentialRampToValueAtTime(0.0001, t + 4);
+    o.connect(g).connect(audio.destination);
+    o.start(t); o.stop(t + 4);
+  });
+}
+
+function tone(p, i) {
+  if (!audio) return;
+  var t = audio.currentTime, level = [0.6, 1, 0.12, 0.08][i];
+  if (sound === 'bell') { if (i === 0) bell(523.25); if (i === 2) bell(392); return; }
+  if (sound === 'none') return;
+  layers[sound].gain.gain.setTargetAtTime(level * (sound === 'sea' ? 0.35 : 0.14), t, p.sec / 3);
+  if (sound === 'sea') layers.sea.filter.frequency.setTargetAtTime(250 + level * 700, t, p.sec / 3);
+}
+
+function step(i) {
+  if (i === 0 && Date.now() >= endAt) return stop('Zostań chwilę w ciszy');
+  var p = PHASES[i];
+  cue.textContent = p.text;
+  orb.style.transitionDuration = p.sec + 's';
+  orb.style.transitionTimingFunction = p.ease || 'ease-in-out';
+  orb.style.transform = 'scale(' + p.scale + ')';
+  tone(p, i);
+  var s = Math.max(0, Math.ceil((endAt - Date.now()) / 1000));
+  left.textContent = 'Pozostało ok. ' + Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2);
+  timer = setTimeout(function () { step((i + 1) % PHASES.length); }, p.sec * 1000);
+}
+
+function stop(message) {
+  running = false;
+  clearTimeout(timer);
+  if (audio) { audio.close(); audio = null; }
+  orb.style.transitionDuration = '1s';
+  orb.style.transform = 'scale(.35)';
+  cue.textContent = message;
+  left.textContent = '';
+  start.textContent = 'Zacznij';
+}
+
+start.onclick = function () {
+  if (running) return stop('Gotowość');
+  running = true;
+  start.textContent = 'Zatrzymaj';
+  endAt = Date.now() + minutes * 60000;
+  var Ctx = window.AudioContext || window.webkitAudioContext;
+  if (Ctx) {
+    audio = new Ctx();
+    setupAudio();
+  }
+  step(0);
+};
+</script>
+<script src="../cookie-banner.js"></script>
+</body>
+</html>
