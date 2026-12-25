@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dudnienia różnicowe – posłuchaj online i wycisz głowę | Katarzyna Jaworska</title>
+<meta name="description" content="Darmowe dudnienia różnicowe 6 Hz i 10 Hz do słuchania w słuchawkach, 5, 10 lub 15 minut, oraz to, co mówią o nich badania.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css">
+<link rel="canonical" href="https://www.reikihealing.pl/blog/dudnienia-roznicowe.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:url" content="https://www.reikihealing.pl/blog/dudnienia-roznicowe.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Dudnienia różnicowe – posłuchaj online i wycisz głowę">
+<meta property="og:description" content="Darmowe dudnienia różnicowe 6 Hz i 10 Hz do słuchania w słuchawkach, 5, 10 lub 15 minut, oraz to, co mówią o nich badania.">
+<meta property="og:image" content="https://www.reikihealing.pl/rainbow_flowing_waves_abstract_banner_design_0507.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Dudnienia różnicowe – posłuchaj online i wycisz głowę",
+  "description": "Darmowe dudnienia różnicowe 6 Hz i 10 Hz do słuchania w słuchawkach, 5, 10 lub 15 minut, oraz to, co mówią o nich badania.",
+  "image": "https://www.reikihealing.pl/rainbow_flowing_waves_abstract_banner_design_0507.jpg",
+  "author": { "@type": "Person", "name": "Katarzyna Jaworska", "url": "https://www.reikihealing.pl" },
+  "publisher": { "@type": "Organization", "name": "Katarzyna Jaworska Reiki", "url": "https://www.reikihealing.pl" },
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "mainEntityOfPage": "https://www.reikihealing.pl/blog/dudnienia-roznicowe.html",
+  "inLanguage": "pl-PL"
+}
+</script>
+<style>
+.stage{display:flex;align-items:center;justify-content:center;height:300px;position:relative}
+.orb{width:260px;height:260px;border-radius:50%;background:radial-gradient(circle,#efe3d3 0%,#dcc5a8 60%,rgba(201,169,138,0) 72%);transform:scale(.8)}
+.orb.on{animation:drift 10s ease-in-out infinite}
+@keyframes drift{50%{transform:scale(1.05)}}
+@media (prefers-reduced-motion:reduce){.orb.on{animation:none}}
+#cue{position:absolute;font-family:'Cormorant Garamond',serif;font-size:1.6rem;text-align:center}
+.controls{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+label{display:flex;gap:10px;justify-content:center;align-items:center;color:#6b6560;font-size:.92rem;margin-top:6px}
+input[type=range]{accent-color:#8b6f4e;width:200px}
+#left{text-align:center;color:#6b6560;min-height:1.7em;margin-top:8px}
+.controls button{font:inherit;cursor:pointer;border-radius:50px;border:1px solid #c9a98a;background:none;color:var(--color-text);padding:9px 22px}
+.controls button[aria-pressed="true"]{background:#efe3d3}
+.controls #start{background:#8b6f4e;border-color:#8b6f4e;color:#fff}
+.safety{padding:16px 20px;border:1px solid var(--color-border);background:var(--color-bg-card);font-size:.9rem}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="container">
+    <a href="/" class="nav-logo">Katarzyna Jaworska | Reiki</a>
+    <div class="nav-right">
+      <a href="/" class="nav-link">Strona główna</a>
+      <a href="../blog.html" class="nav-link active">Blog</a>
+      <a href="/#booking" class="nav-cta">Umów wizytę</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="article-wrap">
+    <a href="../blog.html" class="back-link"><svg viewBox="0 0 12 12"><path d="M10 6H2M6 2L2 6l4 4"/></svg> Wróć do bloga</a>
+    <p class="article-cat">Wyciszenie umysłu</p>
+    <h1 class="article-title">Dudnienia różnicowe: dwa tony, jedna fala</h1>
+    <p class="article-meta"><strong>Załóż słuchawki.</strong> Do każdego ucha popłynie trochę inny dźwięk, a w głowie usłyszysz delikatne pulsowanie. Nic nie musisz robić, tylko słuchać.</p>
+<div class="stage">
+  <div class="orb" id="orb"></div>
+  <div id="cue" aria-live="polite">Słuchawki na uszy</div>
+</div>
+
+<div class="controls">
+  <button type="button" data-beat="6" aria-pressed="true">Wyciszenie · 6 Hz</button>
+  <button type="button" data-beat="10" aria-pressed="false">Spokojna uwaga · 10 Hz</button>
+</div>
+<div class="controls">
+  <button type="button" data-min="5" aria-pressed="true">5 minut</button>
+  <button type="button" data-min="10" aria-pressed="false">10 minut</button>
+  <button type="button" data-min="15" aria-pressed="false">15 minut</button>
+</div>
+<div class="controls">
+  <button type="button" id="start">Zacznij</button>
+  <button type="button" id="check">Sprawdź słuchawki</button>
+  <button type="button" id="sea" aria-pressed="true">Szum morza w tle</button>
+</div>
+<label>Głośność <input type="range" id="vol" min="0" max="100" value="40"></label>
+<p id="left"></p>
+<div class="article-body">
+
+<h2>Czym są dudnienia różnicowe?</h2>
+<p>Gdy lewe ucho słyszy ton 200 Hz, a prawe 206 Hz, mózg „słyszy” dodatkowe pulsowanie 6 razy na sekundę. Tego pulsu nie ma w żadnym z dźwięków, powstaje dopiero w Twojej głowie. Dlatego bez słuchawek to nie działa.</p>
+
+<h2>Jak słuchać?</h2>
+<ul>
+  <li>Załóż słuchawki i sprawdź je przyciskiem powyżej: najpierw lewa strona, potem prawa.</li>
+  <li>Ustaw cicho. Dźwięk ma być tłem, głośniej nie znaczy lepiej.</li>
+  <li>Zamknij oczy. Gdy przyjdzie myśl, wróć uchem do pulsowania.</li>
+</ul>
+
+<h2>Co mówią badania?</h2>
+<p>Zdania są podzielone. <a href="https://pubmed.ncbi.nlm.nih.gov/30073406/" target="_blank" rel="noopener"><u>Metaanaliza z 2019 roku</u></a> (22 badania) znalazła średni efekt dla pamięci, uwagi, niepokoju i odczuwania bólu. <a href="https://pubmed.ncbi.nlm.nih.gov/37205669/" target="_blank" rel="noopener"><u>Przegląd z 2023 roku</u></a> (14 badań) sprawdzał, czy fale mózgowe naprawdę dostrajają się do pulsu, i uznał dowody za niejednoznaczne: pięć prac to potwierdziło, osiem temu przeczyło, a jedna dała wynik mieszany. Nazwy „wyciszenie” i „spokojna uwaga” traktuj więc jako zaproszenie, nie obietnicę. Jednym dźwięk pomoże, innym będzie obojętny.</p>
+
+<p class="safety">Nie słuchaj podczas prowadzenia auta ani obsługi maszyn. Jeśli masz padaczkę lub napady w przeszłości, skonsultuj się najpierw z lekarzem. Przerwij, gdy poczujesz ból głowy, zawroty lub niepokój. To nie zastępuje pomocy lekarza ani psychoterapeuty.</p>
+</div>
+    <div class="article-cta">
+      <h3>Chcesz wyciszyć się głębiej?</h3>
+      <p>Sesje Reiki w Warszawie i online.</p>
+      <a href="/#booking" class="btn-gold">Zarezerwuj sesję</a>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-name">Katarzyna Jaworska</div>
+    <div class="footer-copy">© 2025 Katarzyna Jaworska Reiki · Warszawa</div>
+    <div style="text-align:center;margin-top:12px;font-size:0.75rem;"><a href="../polityka-prywatnosci.html" style="color:var(--color-text-light,#6B6560);text-decoration:none;letter-spacing:0.06em;">Polityka prywatności</a> · <a href="../regulamin.html" style="color:var(--color-text-light,#6B6560);text-decoration:none;letter-spacing:0.06em;">Regulamin</a></div>
+    <div style="text-align:center;margin-top:16px;">
+      <a href="https://www.przelewy24.pl" target="_blank" rel="noopener" aria-label="Przelewy24" style="display:inline-block;opacity:0.7;">
+        <img src="../przelewy24-logo.svg" alt="Przelewy24" height="24" loading="lazy" onerror="this.outerHTML='<span style=&quot;font-size:0.7rem;color:#888;&quot;>Płatności: Przelewy24</span>'">
+      </a>
+    </div>
+  </div>
+</footer>
+<script>
+var orb = document.getElementById('orb'), cue = document.getElementById('cue'),
+    start = document.getElementById('start'), check = document.getElementById('check'),
+    seaBtn = document.getElementById('sea'), vol = document.getElementById('vol'),
+    left = document.getElementById('left');
+var BASE = 200, beat = 6, minutes = 5, sea = true, audio, nodes, timer, endAt;
+
+function choose(attr, el) {
+  document.querySelectorAll('[' + attr + ']').forEach(function (x) { x.setAttribute('aria-pressed', x === el); });
+}
+document.querySelectorAll('[data-min]').forEach(function (b) {
+  b.onclick = function () {
+    minutes = Number(b.dataset.min); choose('data-min', b);
+    if (nodes) endAt = Date.now() + minutes * 60000;
+  };
+});
+document.querySelectorAll('[data-beat]').forEach(function (b) {
+  b.onclick = function () {
+    beat = Number(b.dataset.beat); choose('data-beat', b);
+    if (nodes) nodes.right.frequency.setTargetAtTime(BASE + beat, audio.currentTime, 0.5);
+  };
+});
+
+function level() { return Number(vol.value) / 100 * 0.25; }
+vol.oninput = function () { if (nodes) nodes.master.gain.setTargetAtTime(level(), audio.currentTime, 0.1); };
+seaBtn.onclick = function () {
+  sea = !sea;
+  seaBtn.setAttribute('aria-pressed', sea);
+  if (nodes) nodes.sea.gain.setTargetAtTime(sea ? 0.5 : 0, audio.currentTime, 0.5);
+};
+
+function context() {
+  var Ctx = window.AudioContext || window.webkitAudioContext;
+  if (!audio && Ctx) audio = new Ctx();
+  if (audio) audio.resume();
+  return audio;
+}
+
+// side: 0 = lewe ucho, 1 = prawe
+function toEar(source, merger, side) { source.connect(merger, 0, side); }
+
+function play() {
+  var t = audio.currentTime;
+  var master = audio.createGain();
+  master.gain.setValueAtTime(0, t);
+  master.gain.linearRampToValueAtTime(level(), t + 4);
+  master.connect(audio.destination);
+
+  var merger = audio.createChannelMerger(2);
+  merger.connect(master);
+  var l = audio.createOscillator(), r = audio.createOscillator();
+  l.frequency.value = BASE;
+  r.frequency.value = BASE + beat;
+  toEar(l, merger, 0);
+  toEar(r, merger, 1);
+
+  var buf = audio.createBuffer(1, audio.sampleRate * 4, audio.sampleRate), d = buf.getChannelData(0), last = 0;
+  for (var i = 0; i < d.length; i++) { last = (last + 0.02 * (Math.random() * 2 - 1)) / 1.02; d[i] = last * 3.5; }
+  var noise = audio.createBufferSource(), filter = audio.createBiquadFilter(), seaGain = audio.createGain();
+  noise.buffer = buf; noise.loop = true;
+  filter.type = 'lowpass'; filter.frequency.value = 500;
+  seaGain.gain.value = sea ? 0.5 : 0;
+  noise.connect(filter).connect(seaGain).connect(master);
+
+  l.start(); r.start(); noise.start();
+  nodes = {master: master, right: r, sea: seaGain, all: [l, r, noise]};
+}
+
+function tick() {
+  var s = Math.ceil((endAt - Date.now()) / 1000);
+  if (s <= 0) return stop('Zostań chwilę w ciszy');
+  left.textContent = 'Pozostało ' + Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2);
+  if (s <= 8) nodes.master.gain.setTargetAtTime(0, audio.currentTime, 2);
+}
+
+function stop(message) {
+  clearInterval(timer);
+  if (nodes) {
+    var n = nodes; nodes = null;
+    n.master.gain.cancelScheduledValues(audio.currentTime);
+    n.master.gain.setTargetAtTime(0, audio.currentTime, 0.2);
+    n.all.forEach(function (x) { x.stop(audio.currentTime + 1); });
+  }
+  orb.classList.remove('on');
+  cue.textContent = message;
+  left.textContent = '';
+  start.textContent = 'Zacznij';
+}
+
+start.onclick = function () {
+  if (nodes) return stop('Słuchawki na uszy');
+  if (!context()) { cue.textContent = 'Ta przeglądarka nie odtworzy dźwięku'; return; }
+  endAt = Date.now() + minutes * 60000;
+  play();
+  start.textContent = 'Zatrzymaj';
+  orb.classList.add('on');
+  cue.textContent = 'Słuchaj';
+  tick();
+  timer = setInterval(tick, 500);
+};
+
+check.onclick = function () {
+  if (nodes) stop('Słuchawki na uszy');
+  if (!context()) return;
+  var merger = audio.createChannelMerger(2), g = audio.createGain();
+  g.gain.value = level();
+  merger.connect(g).connect(audio.destination);
+  [0, 1].forEach(function (side) {
+    var o = audio.createOscillator(), t = audio.currentTime + side * 1.5;
+    o.frequency.value = 440;
+    toEar(o, merger, side);
+    o.start(t); o.stop(t + 1);
+    setTimeout(function () { cue.textContent = side ? 'Prawe ucho' : 'Lewe ucho'; }, side * 1500);
+  });
+  setTimeout(function () { if (!nodes) cue.textContent = 'Słuchawki na uszy'; }, 3200);
+};
+</script>
+<script src="../cookie-banner.js"></script>
+</body>
+</html>
