@@ -1,3 +1,19 @@
+/* ── Rok w stopce aktualizuje się sam ───────────────────────────────── */
+(function () {
+  function update() {
+    var year = new Date().getFullYear();
+    function fix(text) { return text.replace(/© \d{4}/, '© ' + year); }
+    document.querySelectorAll('.footer-copy').forEach(function (el) {
+      el.textContent = fix(el.textContent);
+      ['data-pl', 'data-en'].forEach(function (a) {
+        if (el.hasAttribute(a)) el.setAttribute(a, fix(el.getAttribute(a)));
+      });
+    });
+  }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', update);
+  else update();
+})();
+
 /* ── Cookie / Storage Consent Banner ─────────────────────────────────── */
 (function () {
   'use strict';
