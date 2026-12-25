@@ -126,3 +126,12 @@ a { color: inherit; text-decoration: none; }
 /* ── Responsive ── */
 @media (max-width: 900px) { .blog-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 600px) { .blog-grid { grid-template-columns: 1fr; } }
+
+/* ── Nav na telefonie ── */
+@media (max-width: 600px) {
+  .nav .container { padding: 0 16px; gap: 10px; }
+  .nav-logo { font-size: 1.05rem; }
+  .nav-right { gap: 12px; }
+  .nav-right .nav-link[href="/"] { display: none; }
+  .nav-cta { padding: 8px 12px; font-size: 0.7rem; }
+}
