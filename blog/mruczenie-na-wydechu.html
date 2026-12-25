@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mruczenie na wydechu – ćwiczenie, które wycisza | Katarzyna Jaworska</title>
+<meta name="description" content="Spokojny wdech i długie „mmm” na wydechu. Darmowe ćwiczenie z falującym kołem, 1 lub 5 minut, oraz to, co mówią o nim badania.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Jost:wght@300;400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../blog.css">
+<link rel="canonical" href="https://www.reikihealing.pl/blog/mruczenie-na-wydechu.html">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<meta property="og:url" content="https://www.reikihealing.pl/blog/mruczenie-na-wydechu.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Mruczenie na wydechu – ćwiczenie, które wycisza">
+<meta property="og:description" content="Spokojny wdech i długie „mmm” na wydechu. Darmowe ćwiczenie z falującym kołem, 1 lub 5 minut, oraz to, co mówią o nim badania.">
+<meta property="og:image" content="https://www.reikihealing.pl/selective-focus-shot-bee-unbloomed-yellow-dandelion.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Mruczenie na wydechu – ćwiczenie, które wycisza",
+  "description": "Spokojny wdech i długie „mmm” na wydechu. Darmowe ćwiczenie z falującym kołem, 1 lub 5 minut, oraz to, co mówią o nim badania.",
+  "image": "https://www.reikihealing.pl/selective-focus-shot-bee-unbloomed-yellow-dandelion.jpg",
+  "author": { "@type": "Person", "name": "Katarzyna Jaworska", "url": "https://www.reikihealing.pl" },
+  "publisher": { "@type": "Organization", "name": "Katarzyna Jaworska Reiki", "url": "https://www.reikihealing.pl" },
+  "datePublished": "2026-12-25",
+  "dateModified": "2026-12-25",
+  "mainEntityOfPage": "https://www.reikihealing.pl/blog/mruczenie-na-wydechu.html",
+  "inLanguage": "pl-PL"
+}
+</script>
+<style>
+.stage{position:relative;width:min(340px,100%);aspect-ratio:1;margin:0 auto 16px}
+.stage canvas{width:100%;height:100%}
+#cue{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-family:'Cormorant Garamond',serif;font-size:1.7rem}
+.controls{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
+.controls button{font:inherit;cursor:pointer;border-radius:50px;border:1px solid #c9a98a;background:none;color:var(--color-text);padding:9px 22px}
+.controls button[aria-pressed="true"]{background:#efe3d3}
+.controls #start{background:#8b6f4e;border-color:#8b6f4e;color:#fff}
+#left,#micinfo{text-align:center;min-height:1.7em;color:var(--color-text-light)}
+#micinfo{font-size:.88rem}
+.safety{padding:16px 20px;border:1px solid var(--color-border);background:var(--color-bg-card);font-size:.9rem}
+</style>
+</head>
+<body>
+<nav class="nav">
+  <div class="container">
+    <a href="/" class="nav-logo">Katarzyna Jaworska | Reiki</a>
+    <div class="nav-right">
+      <a href="/" class="nav-link">Strona główna</a>
+      <a href="../blog.html" class="nav-link active">Blog</a>
+      <a href="/#booking" class="nav-cta">Umów wizytę</a>
+    </div>
+  </div>
+</nav>
+
+<div class="container">
+  <div class="article-wrap">
+    <a href="../blog.html" class="back-link"><svg viewBox="0 0 12 12"><path d="M10 6H2M6 2L2 6l4 4"/></svg> Wróć do bloga</a>
+    <p class="article-cat">Wyciszenie umysłu</p>
+    <h1 class="article-title">Zamrucz sobie ciszę: mruczenie na wydechu</h1>
+    <p class="article-meta">Spokojny wdech nosem, a potem wydech z zamkniętymi ustami i długim „mmm”, tak jak się mruczy. Nie musi być ładnie ani równo.</p>
+<div class="stage">
+  <canvas id="c" width="680" height="680" aria-hidden="true"></canvas>
+  <div id="cue" aria-live="polite">Gotowość</div>
+</div>
+
+<div class="controls">
+  <button type="button" data-min="1" aria-pressed="true">1 minuta</button>
+  <button type="button" data-min="5" aria-pressed="false">5 minut</button>
+  <button type="button" id="start">Zacznij</button>
+</div>
+<div class="controls">
+  <button type="button" data-tone="130.8" aria-pressed="true">Niski ton</button>
+  <button type="button" data-tone="196" aria-pressed="false">Wyższy ton</button>
+  <button type="button" data-tone="0" aria-pressed="false">Cisza</button>
+  <button type="button" id="mic" aria-pressed="false">Koło słucha mnie</button>
+</div>
+<p id="micinfo">Po włączeniu mikrofonu koło faluje razem z Twoim głosem. Nic nie jest nagrywane ani wysyłane.</p>
+<p id="left"></p>
+<div class="article-body">
+
+<h2>Jak to zrobić?</h2>
+<ul>
+  <li>Usiądź wygodnie i rozluźnij szczękę.</li>
+  <li>Weź zwykły, spokojny wdech nosem.</li>
+  <li>Zamknij usta i na wydechu mrucz „mmm”, tak długo, jak Ci wygodnie.</li>
+  <li>Zauważ, gdzie czujesz drżenie: usta, nos, czoło, klatka piersiowa.</li>
+</ul>
+<p>Ton w tle to tylko podpowiedź. Możesz mruczeć na swojej wysokości.</p>
+
+<h2>Dlaczego może pomagać, gdy głowa pędzi?</h2>
+<p>Mruczenie daje uwadze coś konkretnego: dźwięk i drżenie w ciele. Jednocześnie samo wydłuża wydech. W jodze podobna technika nazywa się bhramari, czyli „oddech pszczoły”.</p>
+
+<h2>Co mówią badania?</h2>
+<p>Są zachęcające, ale bardzo skromne. W małym badaniu pilotażowym z 2023 roku (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC10182780/" target="_blank" rel="noopener"><u>23 osoby</u></a>) wskaźnik stresu wyliczony z zapisu pracy serca był podczas mruczenia niższy niż podczas wysiłku, stresu i snu. <a href="https://pubmed.ncbi.nlm.nih.gov/29321984/" target="_blank" rel="noopener"><u>Przegląd badań nad bhramari z 2018 roku</u></a> znalazł tylko sześć prac, żadna nie miała losowego doboru grup, a ich jakość autorzy ocenili jako bardzo niską. Potrzebne są większe i lepiej zaprojektowane badania.</p>
+
+<p class="safety">Ćwicz na siedząco lub leżąco, nigdy podczas prowadzenia auta. Jeśli zakręci Ci się w głowie albo poczujesz ucisk w uszach, przestań i oddychaj zwyczajnie. To ćwiczenie nie zastępuje pomocy lekarza ani psychoterapeuty.</p>
+</div>
+    <div class="article-cta">
+      <h3>Chcesz wyciszyć się głębiej?</h3>
+      <p>Sesje Reiki w Warszawie i online.</p>
+      <a href="/#booking" class="btn-gold">Zarezerwuj sesję</a>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer-name">Katarzyna Jaworska</div>
+    <div class="footer-copy">© 2025 Katarzyna Jaworska Reiki · Warszawa</div>
+    <div style="text-align:center;margin-top:12px;font-size:0.75rem;"><a href="../polityka-prywatnosci.html" style="color:var(--color-text-light,#6B6560);text-decoration:none;letter-spacing:0.06em;">Polityka prywatności</a> · <a href="../regulamin.html" style="color:var(--color-text-light,#6B6560);text-decoration:none;letter-spacing:0.06em;">Regulamin</a></div>
+    <div style="text-align:center;margin-top:16px;">
+      <a href="https://www.przelewy24.pl" target="_blank" rel="noopener" aria-label="Przelewy24" style="display:inline-block;opacity:0.7;">
+        <img src="../przelewy24-logo.svg" alt="Przelewy24" height="24" loading="lazy" onerror="this.outerHTML='<span style=&quot;font-size:0.7rem;color:#888;&quot;>Płatności: Przelewy24</span>'">
+      </a>
+    </div>
+  </div>
+</footer>
+<script>
+var PHASES = [{text: 'Wdech nosem', sec: 4, from: 0.4, to: 1}, {text: 'Mmmmm…', sec: 8, from: 1, to: 0.4}];
+var cv = document.getElementById('c'), g = cv.getContext('2d'),
+    cue = document.getElementById('cue'), start = document.getElementById('start'),
+    left = document.getElementById('left'), micBtn = document.getElementById('mic'),
+    micInfo = document.getElementById('micinfo');
+var minutes = 1, pitch = 130.8, running = false, i = 0, phaseStart = 0, endAt = 0;
+var audio, osc, gain, micStream, analyser, data, level = 0;
+
+function choose(attr, el) {
+  document.querySelectorAll('[' + attr + ']').forEach(function (x) { x.setAttribute('aria-pressed', x === el); });
+}
+document.querySelectorAll('[data-min]').forEach(function (b) {
+  b.onclick = function () { minutes = Number(b.dataset.min); choose('data-min', b); };
+});
+document.querySelectorAll('[data-tone]').forEach(function (b) {
+  b.onclick = function () { pitch = Number(b.dataset.tone); choose('data-tone', b); tone(); };
+});
+
+function context() {
+  var Ctx = window.AudioContext || window.webkitAudioContext;
+  if (!audio && Ctx) {
+    audio = new Ctx();
+    osc = audio.createOscillator();
+    gain = audio.createGain();
+    gain.gain.value = 0;
+    osc.connect(gain).connect(audio.destination);
+    osc.start();
+  }
+  return audio;
+}
+
+// przy włączonym mikrofonie ton milknie, żeby koło reagowało na głos, a nie na głośnik
+function tone() {
+  if (!audio) return;
+  if (pitch) osc.frequency.value = pitch;
+  var on = running && i === 1 && pitch && !micStream;
+  gain.gain.setTargetAtTime(on ? 0.09 : 0, audio.currentTime, 0.5);
+}
+
+function micOff(message) {
+  if (micStream) micStream.getTracks().forEach(function (t) { t.stop(); });
+  micStream = analyser = null;
+  level = 0;
+  micBtn.setAttribute('aria-pressed', 'false');
+  if (message) micInfo.textContent = message;
+  tone();
+}
+
+micBtn.onclick = function () {
+  if (micStream) return micOff();
+  var fail = 'Nie udało się włączyć mikrofonu. Ćwiczenie działa też bez niego.';
+  if (!navigator.mediaDevices || !context()) return micOff(fail);
+  navigator.mediaDevices.getUserMedia({audio: true}).then(function (stream) {
+    micStream = stream;
+    analyser = audio.createAnalyser();
+    analyser.fftSize = 1024;
+    data = new Uint8Array(analyser.fftSize);
+    audio.createMediaStreamSource(stream).connect(analyser);
+    micBtn.setAttribute('aria-pressed', 'true');
+    tone();
+  }).catch(function () { micOff(fail); });
+};
+
+function setPhase(n) {
+  i = n;
+  phaseStart = performance.now();
+  cue.textContent = PHASES[n].text;
+  tone();
+}
+
+function stop(message) {
+  running = false;
+  cue.textContent = message;
+  left.textContent = '';
+  start.textContent = 'Zacznij';
+  micOff();
+  tone();
+}
+
+start.onclick = function () {
+  if (running) return stop('Gotowość');
+  running = true;
+  start.textContent = 'Zatrzymaj';
+  endAt = Date.now() + minutes * 60000;
+  if (context()) audio.resume();
+  setPhase(0);
+};
+
+function frame(now) {
+  var size = 0.4, wave = 0;
+  if (running) {
+    var p = PHASES[i], k = (now - phaseStart) / (p.sec * 1000);
+    if (k >= 1) {
+      if (i === 1 && Date.now() >= endAt) stop('Posłuchaj ciszy');
+      else setPhase(1 - i);
+    } else {
+      size = p.from + (p.to - p.from) * (0.5 - Math.cos(Math.PI * k) / 2);
+      if (i === 1) wave = 0.25;
+    }
+    var s = Math.max(0, Math.ceil((endAt - Date.now()) / 1000));
+    if (running) left.textContent = 'Pozostało ok. ' + Math.floor(s / 60) + ':' + ('0' + s % 60).slice(-2);
+  }
+  if (analyser) {
+    analyser.getByteTimeDomainData(data);
+    var sum = 0;
+    for (var n = 0; n < data.length; n++) sum += Math.pow((data[n] - 128) / 128, 2);
+    level += (Math.min(1, Math.sqrt(sum / data.length) * 8) - level) * 0.15;
+    wave = level;
+  }
+  draw(size, wave, now / 1000);
+  requestAnimationFrame(frame);
+}
+
+function draw(size, wave, t) {
+  g.clearRect(0, 0, 680, 680);
+  [1, 0.82, 0.64].forEach(function (ring, r) {
+    g.beginPath();
+    for (var a = 0; a <= 360; a += 2) {
+      var rad = a * Math.PI / 180;
+      var R = 290 * size * ring + wave * 24 * Math.sin(rad * 9 + t * (5 + r * 2) + r * 2);
+      g[a ? 'lineTo' : 'moveTo'](340 + R * Math.cos(rad), 340 + R * Math.sin(rad));
+    }
+    g.closePath();
+    g.fillStyle = 'rgba(201,169,138,' + (0.16 + r * 0.08) + ')';
+    g.fill();
+    g.strokeStyle = 'rgba(139,111,78,.5)';
+    g.lineWidth = 2;
+    g.stroke();
+  });
+}
+requestAnimationFrame(frame);
+</script>
+<script src="../cookie-banner.js"></script>
+</body>
+</html>
